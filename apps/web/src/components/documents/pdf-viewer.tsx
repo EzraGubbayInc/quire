@@ -141,6 +141,8 @@ export function PdfViewer({
           standardFontDataUrl: '/pdfjs/standard_fonts/',
           cMapUrl: '/pdfjs/cmaps/',
           cMapPacked: true,
+          // Image decoders (CCITT fax, JBIG2, JPEG 2000). Without them a scanned page draws blank and no error is thrown.
+          wasmUrl: '/pdfjs/wasm/',
         }).promise;
         log('info', 'viewer', 'document loaded', {
           pages: d.numPages,
