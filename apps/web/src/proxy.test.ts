@@ -35,6 +35,8 @@ const ASSETS = [
   '/pdfjs/cmaps/Adobe-GB1-UCS2.bcmap',
   '/pdfjs/standard_fonts/FoxitSerif.pfb',
   '/pdfjs/standard_fonts/LiberationSans-Regular.ttf',
+  '/pdfjs/wasm/jbig2.wasm',
+  '/pdfjs/wasm/jbig2_nowasm_fallback.js',
   '/mathjax/tex-svg.js',
   '/mathjax/tex-mml-chtml.js',
   '/mathjax/output/chtml/fonts/woff-v2/MathJax_Main-Bold.woff',
@@ -60,6 +62,9 @@ const LOOKALIKES = [
   '/icons/x/y.png',
   '/pdfjs/x/documents/y',
   '/pdfjs/cmaps/LICENSE',
+  '/pdfjs/wasm/LICENSE_JBIG2',
+  '/pdfjs/wasm/x/jbig2.wasm',
+  '/pdfjs/wasm/documents/y',
   '/mathjax/x/documents/y',
   '/mathjax/../etc/passwd',
 ];

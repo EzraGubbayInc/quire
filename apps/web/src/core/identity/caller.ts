@@ -84,11 +84,12 @@ const PUBLIC_EXACT = new Set([
   '/pdf.worker.min.mjs',
 ]);
 
-// GET/HEAD static assets, anchored and extension-restricted. pdf.js fetches its fonts and CMaps from
-// inside its worker; public like the worker itself (fonts and CMaps are not private).
+// GET/HEAD static assets, anchored and extension-restricted. pdf.js fetches its fonts, CMaps and image decoders
+// from inside its worker; public like the worker itself (none of them is private).
 const PUBLIC_ASSETS = [
   /^\/icons\/[A-Za-z0-9_-][A-Za-z0-9_.-]*\.png$/,
   /^\/pdfjs\/(?:cmaps|standard_fonts)\/[A-Za-z0-9_-][A-Za-z0-9_.-]*\.(?:bcmap|pfb|ttf)$/,
+  /^\/pdfjs\/wasm\/[A-Za-z0-9_-][A-Za-z0-9_.-]*\.(?:wasm|js)$/,
   /^\/mathjax\/(?:[A-Za-z0-9_-][A-Za-z0-9_.-]*\/)*[A-Za-z0-9_-][A-Za-z0-9_.-]*\.(?:js|woff2?|ttf|json|css)$/,
 ];
 
